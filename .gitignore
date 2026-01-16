@@ -1,6 +1,8 @@
 # build output
 dist/
 .output/
+*.zip
+dist*.zip
 
 # dependencies
 node_modules/
