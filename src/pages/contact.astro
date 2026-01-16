@@ -1,0 +1,138 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contact | Quiero Bailar Sola" description="Get in touch with Quiero Bailar Sola - questions, bookings, and inquiries.">
+  <section class="section-padding bg-black">
+    <div class="container-custom">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-16">
+          <h1 class="font-display font-semibold text-5xl md:text-7xl uppercase tracking-tight mb-6">
+            Contact Us
+          </h1>
+          <p class="text-xl text-white/80">
+            Have questions? We're here to help.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 mb-16">
+          <!-- Contact Form -->
+          <div>
+            <h2 class="font-display font-semibold text-2xl uppercase mb-6">Send a Message</h2>
+            <form class="space-y-6" id="contact-form">
+              <div>
+                <label for="name" class="block text-sm uppercase tracking-wide mb-2 text-white/80">
+                  Name
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent"
+                  placeholder="Your name"
+                />
+              </div>
+              <div>
+                <label for="email" class="block text-sm uppercase tracking-wide mb-2 text-white/80">
+                  Email
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent"
+                  placeholder="your.email@example.com"
+                />
+              </div>
+              <div>
+                <label for="subject" class="block text-sm uppercase tracking-wide mb-2 text-white/80">
+                  Subject
+                </label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  required
+                  class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent"
+                  placeholder="What's this about?"
+                />
+              </div>
+              <div>
+                <label for="message" class="block text-sm uppercase tracking-wide mb-2 text-white/80">
+                  Message
+                </label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  required
+                  class="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-brand-orange focus:border-transparent resize-none"
+                  placeholder="Tell us more..."
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary w-full">
+                Send Message
+              </button>
+              <p class="text-xs text-white/50 text-center">
+                Note: This is a front-end form. Backend integration needed for actual submission.
+              </p>
+            </form>
+          </div>
+
+          <!-- Contact Information -->
+          <div>
+            <h2 class="font-display font-semibold text-2xl uppercase mb-6">Get in Touch</h2>
+            <div class="space-y-8">
+              <div>
+                <h3 class="font-display font-semibold text-lg uppercase mb-3 text-brand-orange">Email</h3>
+                <a href="mailto:hello@quierobailarsola.com" class="text-white/80 hover:text-brand-orange transition-colors">
+                  hello@quierobailarsola.com
+                </a>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-lg uppercase mb-3 text-brand-pink">Instagram</h3>
+                <a 
+                  href="https://instagram.com/quierobailarsola" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="text-white/80 hover:text-brand-pink transition-colors"
+                >
+                  @quierobailarsola
+                </a>
+              </div>
+              <div>
+                <h3 class="font-display font-semibold text-lg uppercase mb-3 text-brand-orange">Location</h3>
+                <p class="text-white/80">
+                  Amsterdam, Netherlands<br />
+                  Classes held at premium studio locations
+                </p>
+              </div>
+              <div class="pt-8 border-t border-white/10">
+                <h3 class="font-display font-semibold text-lg uppercase mb-4">Business Hours</h3>
+                <div class="space-y-2 text-white/80 text-sm">
+                  <p>Monday - Friday: 9:00 AM - 8:00 PM</p>
+                  <p>Saturday: 10:00 AM - 6:00 PM</p>
+                  <p>Sunday: Closed</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Form submission handler (front-end only - no backend)
+  const form = document.getElementById('contact-form');
+  if (form) {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Placeholder: In production, this would send data to a backend API
+      alert('Thank you for your message! This is a demo form. Please configure a backend service for actual submissions.');
+    });
+  }
+</script>

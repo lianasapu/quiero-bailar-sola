@@ -1,0 +1,80 @@
+---
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-sm border-b border-white/10">
+  <nav class="container-custom py-4 flex items-center justify-between">
+    <!-- Logo/Brand -->
+    <a href="/" class="font-display font-semibold text-2xl uppercase tracking-tight hover:text-brand-orange transition-colors">
+      Quiero Bailar Sola
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex items-center gap-4">
+      <a href="/selling" class="px-6 py-2 border-2 border-brand-pink text-white font-display font-semibold text-sm uppercase tracking-wide rounded hover:bg-brand-pink transition-colors">Sign Up</a>
+      <a href="#read-more" class="px-6 py-2 border-2 border-brand-orange text-white font-display font-semibold text-sm uppercase tracking-wide rounded hover:bg-brand-orange transition-colors">Read More</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button
+      id="mobile-menu-toggle"
+      class="md:hidden text-white p-2 hover:text-brand-orange transition-colors focus:outline-none focus:ring-2 focus:ring-brand-orange rounded"
+      aria-label="Toggle menu"
+      aria-expanded="false"
+    >
+      <svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+      <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div
+    id="mobile-menu"
+    class="hidden md:hidden absolute top-full left-0 right-0 bg-black border-b border-white/10"
+  >
+    <div class="container-custom py-6 flex flex-col gap-4">
+      <a href="/selling" class="px-6 py-2 border-2 border-brand-pink text-white font-display font-semibold text-sm uppercase tracking-wide rounded hover:bg-brand-pink transition-colors text-center">Sign Up</a>
+      <a href="#read-more" class="px-6 py-2 border-2 border-brand-orange text-white font-display font-semibold text-sm uppercase tracking-wide rounded hover:bg-brand-orange transition-colors text-center">Read More</a>
+      <div class="border-t border-white/10 pt-4 mt-2 flex flex-col gap-3">
+        <a href="/" class="text-white hover:text-brand-orange transition-colors py-2">Home</a>
+        <a href="/about" class="text-white hover:text-brand-orange transition-colors py-2">About</a>
+        <a href="/programs" class="text-white hover:text-brand-orange transition-colors py-2">Programs</a>
+        <a href="/selling" class="text-white hover:text-brand-orange transition-colors py-2">Selling</a>
+        <a href="/schedule" class="text-white hover:text-brand-orange transition-colors py-2">Schedule</a>
+        <a href="/reviews" class="text-white hover:text-brand-orange transition-colors py-2">Reviews</a>
+        <a href="/contact" class="text-white hover:text-brand-orange transition-colors py-2">Contact</a>
+        <a href="/faq" class="text-white hover:text-brand-orange transition-colors py-2">FAQ</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const mobileMenuToggle = document.getElementById('mobile-menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const menuIcon = document.getElementById('menu-icon');
+  const closeIcon = document.getElementById('close-icon');
+
+  if (mobileMenuToggle && mobileMenu) {
+    mobileMenuToggle.addEventListener('click', () => {
+      const isExpanded = mobileMenuToggle.getAttribute('aria-expanded') === 'true';
+      mobileMenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenu.classList.toggle('hidden');
+      menuIcon?.classList.toggle('hidden');
+      closeIcon?.classList.toggle('hidden');
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+      if (!mobileMenuToggle.contains(e.target as Node) && !mobileMenu.contains(e.target as Node)) {
+        mobileMenu.classList.add('hidden');
+        mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        menuIcon?.classList.remove('hidden');
+        closeIcon?.classList.add('hidden');
+      }
+    });
+  }
+</script>

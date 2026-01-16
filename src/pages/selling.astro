@@ -1,0 +1,128 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Buy | Quiero Bailar Sola" description="Purchase dance programs: 6-week courses, bootcamp intensives, and memberships.">
+  <section class="section-padding bg-black">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center mb-16">
+        <h1 class="font-display font-semibold text-5xl md:text-7xl uppercase tracking-tight mb-6">
+          Choose Your Program
+        </h1>
+        <p class="text-xl text-white/80">
+          Secure checkout via Stripe. Start your transformation today.
+        </p>
+      </div>
+
+      <!-- Product Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+        <!-- 6-Week Course -->
+        <div class="bg-white/5 border-2 border-white/10 p-8 rounded-lg hover:border-brand-orange transition-all">
+          <h2 class="font-display font-semibold text-3xl uppercase mb-4">6-Week Course</h2>
+          <div class="text-4xl font-display font-semibold mb-6 text-brand-orange">€299</div>
+          <ul class="space-y-3 text-left mb-8 text-white/80">
+            <li class="flex items-start">
+              <span class="text-brand-orange mr-2">✓</span>
+              <span>6 intensive weeks of training</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-orange mr-2">✓</span>
+              <span>Weekly group sessions with expert instructors</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-orange mr-2">✓</span>
+              <span>Final performance showcase opportunity</span>
+            </li>
+          </ul>
+          <a 
+            href="https://pay.example.com/6week-course" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="btn-primary w-full text-center block"
+          >
+            Buy Now
+          </a>
+        </div>
+
+        <!-- Bootcamp Intensive -->
+        <div class="bg-white/5 border-2 border-white/10 p-8 rounded-lg hover:border-brand-pink transition-all">
+          <h2 class="font-display font-semibold text-3xl uppercase mb-4">Bootcamp Intensive Day</h2>
+          <div class="text-4xl font-display font-semibold mb-6 text-brand-pink">€149</div>
+          <ul class="space-y-3 text-left mb-8 text-white/80">
+            <li class="flex items-start">
+              <span class="text-brand-pink mr-2">✓</span>
+              <span>Full-day intensive training session</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-pink mr-2">✓</span>
+              <span>Multiple choreography routines</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-pink mr-2">✓</span>
+              <span>Performance practice and video recordings</span>
+            </li>
+          </ul>
+          <a 
+            href="https://pay.example.com/bootcamp-intensive" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="btn-primary w-full text-center block"
+          >
+            Buy Now
+          </a>
+        </div>
+
+        <!-- Membership Subscription -->
+        <div class="bg-white/5 border-2 border-brand-orange p-8 rounded-lg">
+          <div class="text-xs uppercase tracking-wide text-brand-orange mb-2">Most Popular</div>
+          <h2 class="font-display font-semibold text-3xl uppercase mb-4">Membership Subscription</h2>
+          <div class="text-4xl font-display font-semibold mb-2 text-brand-orange">€79</div>
+          <div class="text-sm text-white/60 mb-6">per month</div>
+          <ul class="space-y-3 text-left mb-8 text-white/80">
+            <li class="flex items-start">
+              <span class="text-brand-orange mr-2">✓</span>
+              <span>Unlimited weekly classes</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-orange mr-2">✓</span>
+              <span>Monthly exclusive workshops</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-brand-orange mr-2">✓</span>
+              <span>Priority booking and special events access</span>
+            </li>
+          </ul>
+          <a 
+            href="https://pay.example.com/membership" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            class="btn-primary w-full text-center block"
+          >
+            Subscribe Now
+          </a>
+        </div>
+      </div>
+
+      <!-- Trust Indicators -->
+      <div class="max-w-3xl mx-auto text-center space-y-6 pt-12 border-t border-white/10">
+        <p class="text-sm text-white/60">
+          <strong class="text-white">Note:</strong> Prices are placeholders. Actual payment links will be configured with your Stripe account.
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-6 text-sm text-white/70">
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+            </svg>
+            <span>Secure checkout via Stripe</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <svg class="w-5 h-5 text-brand-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+            </svg>
+            <span>Instant access after payment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

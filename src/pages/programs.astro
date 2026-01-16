@@ -1,0 +1,85 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Programs | Quiero Bailar Sola" description="Discover our premium dance programs: 6-week courses, bootcamp intensives, and memberships.">
+  <section class="section-padding bg-black">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center mb-16">
+        <h1 class="font-display font-semibold text-5xl md:text-7xl uppercase tracking-tight mb-6">
+          Our Programs
+        </h1>
+        <p class="text-2xl text-white/80">
+          Choose the program that fits your journey.
+        </p>
+      </div>
+
+      <!-- Program Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+        <!-- 6-Week Course -->
+        <div class="bg-white/5 border border-white/10 p-8 rounded-lg hover:border-brand-orange transition-colors">
+          <h2 class="font-display font-semibold text-3xl uppercase mb-4">6-Week Course</h2>
+          <p class="text-white/80 mb-6 leading-relaxed">
+            A comprehensive program designed to transform your dance skills and boost your confidence. Perfect for beginners and intermediate dancers.
+          </p>
+          <ul class="space-y-2 text-sm text-white/70 mb-8">
+            <li>• 6 intensive weeks</li>
+            <li>• Weekly group sessions</li>
+            <li>• Performance showcase</li>
+            <li>• Community support</li>
+          </ul>
+          <a href="/selling" class="btn-ghost w-full text-center block">Learn More</a>
+        </div>
+
+        <!-- Bootcamp Intensive -->
+        <div class="bg-white/5 border border-white/10 p-8 rounded-lg hover:border-brand-pink transition-colors">
+          <h2 class="font-display font-semibold text-3xl uppercase mb-4">Bootcamp Intensive Day</h2>
+          <p class="text-white/80 mb-6 leading-relaxed">
+            One powerful day of high-energy training. Push your limits, learn new choreography, and connect with the community.
+          </p>
+          <ul class="space-y-2 text-sm text-white/70 mb-8">
+            <li>• Full-day intensive</li>
+            <li>• Multiple choreography sessions</li>
+            <li>• Performance practice</li>
+            <li>• Take-home routines</li>
+          </ul>
+          <a href="/selling" class="btn-ghost w-full text-center block">Learn More</a>
+        </div>
+
+        <!-- Membership -->
+        <div class="bg-white/5 border border-white/10 p-8 rounded-lg hover:border-brand-orange transition-colors">
+          <h2 class="font-display font-semibold text-3xl uppercase mb-4">Membership Subscription</h2>
+          <p class="text-white/80 mb-6 leading-relaxed">
+            Ongoing access to classes, workshops, and community events. Perfect for dancers who want continuous growth and connection.
+          </p>
+          <ul class="space-y-2 text-sm text-white/70 mb-8">
+            <li>• Weekly classes</li>
+            <li>• Monthly workshops</li>
+            <li>• Exclusive content</li>
+            <li>• Priority booking</li>
+          </ul>
+          <a href="/selling" class="btn-ghost w-full text-center block">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Additional Info -->
+      <div class="max-w-3xl mx-auto space-y-8 text-center">
+        <div class="bg-white/5 border border-white/10 p-8 rounded-lg">
+          <h2 class="font-display font-semibold text-2xl uppercase mb-4">What to Expect</h2>
+          <p class="text-white/80 leading-relaxed mb-4">
+            All our programs are designed with your growth in mind. You'll work with experienced instructors, learn dynamic choreography, and build lasting connections with fellow dancers.
+          </p>
+          <p class="text-white/70 text-sm">
+            No experience required. All levels welcome. Come as you are, leave transformed.
+          </p>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-col sm:flex-row gap-4 justify-center pt-8">
+          <a href="/selling" class="btn-primary">Buy Now</a>
+          <a href="/reviews" class="btn-secondary">Read Reviews</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

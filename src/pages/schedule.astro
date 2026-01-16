@@ -1,0 +1,112 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Schedule | Quiero Bailar Sola" description="View upcoming classes, bootcamps, and events schedule.">
+  <section class="section-padding bg-black">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-16">
+          <h1 class="font-display font-semibold text-5xl md:text-7xl uppercase tracking-tight mb-6">
+            Schedule
+          </h1>
+          <p class="text-xl text-white/80">
+            Find your perfect time to dance.
+          </p>
+        </div>
+
+        <!-- Schedule List -->
+        <div class="space-y-8 mb-12">
+          <!-- Weekly Classes -->
+          <div class="bg-white/5 border border-white/10 p-8 rounded-lg">
+            <h2 class="font-display font-semibold text-3xl uppercase mb-6">Weekly Classes</h2>
+            <div class="space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-white/10">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Monday Evening</div>
+                  <div class="text-white/70 text-sm">7:00 PM - 8:30 PM</div>
+                </div>
+                <div class="text-sm text-brand-orange uppercase tracking-wide">Members Only</div>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-white/10">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Wednesday Morning</div>
+                  <div class="text-white/70 text-sm">10:00 AM - 11:30 AM</div>
+                </div>
+                <div class="text-sm text-brand-pink uppercase tracking-wide">Members Only</div>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Friday Evening</div>
+                  <div class="text-white/70 text-sm">7:00 PM - 8:30 PM</div>
+                </div>
+                <div class="text-sm text-brand-orange uppercase tracking-wide">Members Only</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Upcoming Bootcamps -->
+          <div class="bg-white/5 border border-white/10 p-8 rounded-lg">
+            <h2 class="font-display font-semibold text-3xl uppercase mb-6">Upcoming Bootcamps</h2>
+            <div class="space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-white/10">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Intensive Bootcamp</div>
+                  <div class="text-white/70 text-sm">Saturday, [Date] - 10:00 AM - 6:00 PM</div>
+                </div>
+                <a href="/selling" class="btn-ghost text-sm py-2 px-4">Book Now</a>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Intensive Bootcamp</div>
+                  <div class="text-white/70 text-sm">Saturday, [Date] - 10:00 AM - 6:00 PM</div>
+                </div>
+                <a href="/selling" class="btn-ghost text-sm py-2 px-4">Book Now</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6-Week Course Start Dates -->
+          <div class="bg-white/5 border border-white/10 p-8 rounded-lg">
+            <h2 class="font-display font-semibold text-3xl uppercase mb-6">6-Week Course Start Dates</h2>
+            <div class="space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-4 border-b border-white/10">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Spring Cohort</div>
+                  <div class="text-white/70 text-sm">Starting [Date] - Every Monday, 7:00 PM</div>
+                </div>
+                <a href="/selling" class="btn-ghost text-sm py-2 px-4">Enroll Now</a>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+                <div>
+                  <div class="font-display font-semibold text-xl mb-1">Summer Cohort</div>
+                  <div class="text-white/70 text-sm">Starting [Date] - Every Monday, 7:00 PM</div>
+                </div>
+                <a href="/selling" class="btn-ghost text-sm py-2 px-4">Enroll Now</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embed Ready Section (Placeholder) -->
+        <div class="bg-white/5 border border-white/10 p-8 rounded-lg mb-12 text-center">
+          <h2 class="font-display font-semibold text-2xl uppercase mb-4">Live Calendar</h2>
+          <p class="text-white/70 mb-6">
+            A scheduling provider calendar can be embedded here (e.g., Calendly, Acuity, etc.).
+          </p>
+          <div class="bg-white/10 h-64 rounded flex items-center justify-center text-white/50">
+            [Calendar Embed Placeholder]
+          </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center pt-8 border-t border-white/10">
+          <p class="text-lg text-white/80 mb-6">
+            Have questions about the schedule? Get in touch.
+          </p>
+          <a href="/contact" class="btn-primary">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

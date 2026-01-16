@@ -1,0 +1,191 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Quiero Bailar Sola | Premium Dance Programs">
+  <!-- Hero Video Banner -->
+  <section class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+    <!-- Desktop Video -->
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="/hero-desktop-poster.jpg"
+      class="hidden md:block absolute inset-0 w-full h-full object-cover"
+    >
+      <source src="/hero-desktop.mp4" type="video/mp4" />
+      <!-- Fallback image if video doesn't load -->
+      <img src="/hero-desktop-poster.jpg" alt="Quiero Bailar Sola" class="w-full h-full object-cover" />
+    </video>
+    
+    <!-- Mobile Video -->
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      poster="/hero-mobile-poster.jpg"
+      class="md:hidden absolute inset-0 w-full h-full object-cover"
+    >
+      <source src="/hero-mobile.mp4" type="video/mp4" />
+      <!-- Fallback image if video doesn't load -->
+      <img src="/hero-mobile-poster.jpg" alt="Quiero Bailar Sola" class="w-full h-full object-cover" />
+    </video>
+    
+    <!-- Dark Overlay -->
+    <div class="absolute inset-0 bg-black/60"></div>
+    
+    <!-- Content -->
+    <div class="relative z-10 container-custom text-center">
+      <h1 class="font-display font-semibold text-4xl sm:text-5xl md:text-7xl lg:text-8xl uppercase tracking-tight mb-4 leading-tight text-white">
+        QUIERO BAILAR SOLA
+      </h1>
+      <p class="font-display font-normal text-lg sm:text-xl md:text-2xl uppercase tracking-wide mb-12 text-white">
+        INDEPENDENT TOGETHER
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="/selling" class="px-8 py-3 border-2 border-brand-pink text-white font-display font-semibold text-sm uppercase tracking-wide rounded hover:bg-brand-pink transition-colors inline-block">
+          Sign Up
+        </a>
+        <a href="#read-more" class="px-8 py-3 border-2 border-brand-orange text-white font-display font-semibold text-sm uppercase tracking-wide rounded hover:bg-brand-orange transition-colors inline-block">
+          Read More
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Read More Section (scroll target) -->
+  <section id="read-more" class="section-padding bg-black scroll-mt-20">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center space-y-8">
+        <h2 class="font-display font-semibold text-4xl md:text-6xl uppercase tracking-tight mb-6">
+          Who We Are
+        </h2>
+        <p class="text-xl md:text-2xl text-white/90 leading-relaxed">
+          Premium dance programs designed to unleash your confidence. High-energy sessions. Bold moves. Bold you.
+        </p>
+        <p class="text-lg text-white/70 leading-relaxed">
+          We offer transformative 6-week courses, intensive bootcamp days, and recurring memberships for dancers at every level. Whether you're a beginner or seasoned performer, find your power on the dance floor.
+        </p>
+        <div class="pt-8">
+          <a href="/programs" class="btn-ghost inline-block">Explore Programs</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Highlights / Social Proof Strip -->
+  <section class="py-12 bg-white text-black border-y-2 border-brand-orange">
+    <div class="container-custom">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        <div>
+          <div class="font-display font-semibold text-4xl md:text-5xl mb-2">500+</div>
+          <div class="text-lg uppercase tracking-wide">Dancers</div>
+        </div>
+        <div>
+          <div class="font-display font-semibold text-4xl md:text-5xl mb-2">6-Week</div>
+          <div class="text-lg uppercase tracking-wide">Programs</div>
+        </div>
+        <div>
+          <div class="font-display font-semibold text-4xl md:text-5xl mb-2">Amsterdam</div>
+          <div class="text-lg uppercase tracking-wide">+ Beyond</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Impressions Section -->
+  <section class="section-padding bg-black">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center mb-12">
+        <h2 class="font-display font-semibold text-4xl md:text-6xl uppercase tracking-tight mb-6">
+          Featured Impressions
+        </h2>
+        <p class="text-xl text-white/80">
+          See what dancers are saying about their journey with us.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+        <!-- Review Card 1 -->
+        <div class="bg-white/5 border border-white/10 p-6 rounded-lg hover:border-brand-orange transition-colors">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wide text-brand-orange">6-Week Course</span>
+          </div>
+          <p class="text-white/90 mb-4 italic">"Changed my entire perspective on movement. I feel so much more confident now."</p>
+          <div class="text-sm text-white/60">— Sarah M.</div>
+        </div>
+
+        <!-- Review Card 2 -->
+        <div class="bg-white/5 border border-white/10 p-6 rounded-lg hover:border-brand-pink transition-colors">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wide text-brand-pink">Bootcamp Intensive</span>
+          </div>
+          <p class="text-white/90 mb-4 italic">"Intense, empowering, and exactly what I needed. The energy is incredible."</p>
+          <div class="text-sm text-white/60">— Emma L.</div>
+        </div>
+
+        <!-- Review Card 3 -->
+        <div class="bg-white/5 border border-white/10 p-6 rounded-lg hover:border-brand-orange transition-colors">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wide text-brand-orange">Membership</span>
+          </div>
+          <p class="text-white/90 mb-4 italic">"The community here is amazing. I keep coming back every week."</p>
+          <div class="text-sm text-white/60">— Maria K.</div>
+        </div>
+
+        <!-- Review Card 4 -->
+        <div class="bg-white/5 border border-white/10 p-6 rounded-lg hover:border-brand-pink transition-colors">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wide text-brand-pink">6-Week Course</span>
+          </div>
+          <p class="text-white/90 mb-4 italic">"I was nervous at first, but the instructors made me feel at home."</p>
+          <div class="text-sm text-white/60">— Lisa T.</div>
+        </div>
+
+        <!-- Review Card 5 -->
+        <div class="bg-white/5 border border-white/10 p-6 rounded-lg hover:border-brand-orange transition-colors">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wide text-brand-orange">Bootcamp Intensive</span>
+          </div>
+          <p class="text-white/90 mb-4 italic">"One day, lifetime impact. Highly recommend to anyone ready to push boundaries."</p>
+          <div class="text-sm text-white/60">— Anna R.</div>
+        </div>
+
+        <!-- Review Card 6 -->
+        <div class="bg-white/5 border border-white/10 p-6 rounded-lg hover:border-brand-pink transition-colors">
+          <div class="mb-4">
+            <span class="text-xs uppercase tracking-wide text-brand-pink">Membership</span>
+          </div>
+          <p class="text-white/90 mb-4 italic">"Best investment in myself. The ongoing support is everything."</p>
+          <div class="text-sm text-white/60">— Sofia D.</div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="/reviews" class="btn-secondary">See All Impressions</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Purchase Focus Section -->
+  <section class="section-padding bg-white text-black">
+    <div class="container-custom">
+      <div class="max-w-4xl mx-auto text-center space-y-8">
+        <h2 class="font-display font-semibold text-4xl md:text-6xl uppercase tracking-tight mb-6">
+          Ready to Start?
+        </h2>
+        <p class="text-xl md:text-2xl leading-relaxed">
+          Choose your program. Transform your movement. Own your power.
+        </p>
+        <p class="text-lg text-black/70 leading-relaxed">
+          One-time programs or recurring memberships. All designed to help you dance with confidence and energy.
+        </p>
+        <div class="pt-8">
+          <a href="/selling" class="btn-primary inline-block">Buy Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
